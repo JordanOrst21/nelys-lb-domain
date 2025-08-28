@@ -1,0 +1,9 @@
+quarkus:
+  datasource:
+    db-kind: mysql
+    username: admin
+    password: root
+    jdbc:
+      url: jdbc:mysql://localhost:3306/nelys
+    devservices:
+      enabled: false
